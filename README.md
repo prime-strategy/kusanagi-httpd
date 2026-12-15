@@ -4,12 +4,12 @@ Apache HTTP Server( for KUSANAGI Runs on Docker )
 
 # Versions (tags)
 
-- 2.4.71-r2
+- 2.4.72-r0
 
 # Image Content
 
 - Alpine:3.25.0
-- httpd-2.4.71
+- httpd-2.4.72
 
 # Architectures
 

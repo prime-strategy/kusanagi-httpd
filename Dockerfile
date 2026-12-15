@@ -3,7 +3,7 @@
 #//----------------------------------------------------------------------------
 #// httpd_check is pure Go (no cgo), so it cross-compiles on the native build
 #// platform instead of paying for emulation.
-FROM --platform=$BUILDPLATFORM golang:1.26.11-alpine3.24 AS build-go
+FROM --platform=$BUILDPLATFORM golang:1.26.12-alpine3.25 AS build-go
 ARG TARGETOS TARGETARCH TARGETVARIANT
 COPY files/httpd_check.go /tmp
 RUN set -eux; \
@@ -18,8 +18,8 @@ FROM alpine:3.25.0
 ARG TARGETARCH
 LABEL maintainer=kusanagi@prime-strategy.co.jp
 
-ENV HTTPD_VERSION=2.4.71
-ENV HTTPD_SHA256=2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62
+ENV HTTPD_VERSION=2.4.72
+ENV HTTPD_SHA256=da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051
 ENV HTTPD_PREFIX=/usr/local/apache2
 ENV PATH=$HTTPD_PREFIX/bin:$PATH
 ENV FQDN=localhost
